@@ -1,7 +1,6 @@
 
 <html lang="it">
 <head>
-   <link rel="icon" href="/favicon.ico">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -12,13 +11,21 @@
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#142b40">
 
+    <!-- Favicon (ICO + PNG + Apple Touch Icon + parametro anti-cache) -->
+    <link rel="icon" type="image/x-icon" sizes="any" href="/favicon.ico?v=2">
+    <link rel="icon" type="image/png" href="/favicon.png?v=2">
+    <link rel="shortcut icon" href="/favicon.ico?v=2">
+    <link rel="apple-touch-icon" href="/favicon.png?v=2">
+
+    <!-- Open Graph / Condivisione Social -->
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mauriziobernardini.it/">
     <meta property="og:title" content="Maurizio Bernardini | Giornalista professionista e spin doctor">
     <meta property="og:description" content="Giornalista professionista e spin doctor. Comunicazione politica e istituzionale.">
+    <meta property="og:image" content="https://mauriziobernardini.it/favicon.png">
     <meta property="og:locale" content="it_IT">
 
-    
-<link rel="canonical" href="https://mauriziobernardini.it/">
+    <link rel="canonical" href="https://mauriziobernardini.it/">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 
