@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="it">
 <head>
     <meta charset="UTF-8">
@@ -477,6 +478,13 @@
             color: var(--muted);
             margin-bottom: 25px;
             font-weight: 700;
+        }
+
+        .contact-actions {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
         }
 
         .contact-button {
@@ -1091,9 +1099,14 @@
                         Consulenze strategiche, comunicazione istituzionale,
                         campagne elettorali e media relations.
                     </p>
-                    <a href="mailto:info@mauriziobernardini.it" class="contact-button">
-                        Scrivi una mail
-                    </a>
+                    <div class="contact-actions">
+                        <a href="mailto:info@mauriziobernardini.it" class="contact-button">
+                            Scrivimi via email   →
+                        </a>
+                        <a href="https://www.linkedin.com/in/mauber" target="_blank" rel="noopener noreferrer" class="contact-button">
+                            Profilo LinkedIn   →
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -1104,7 +1117,7 @@
         <div class="container footer-inner">
             <div>
                 <div class="footer-name">Maurizio Bernardini</div>
-                <div class="footer-meta">Giornalista professionista e spin doctor indipendente</div>
+                <div class="footer-meta">P.IVA: 01792410530</div>
             </div>
 
             <div class="footer-links">
