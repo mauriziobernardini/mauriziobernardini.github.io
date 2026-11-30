@@ -492,6 +492,7 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
+            gap: 10px;
             padding: 15px 25px;
             background: var(--navy);
             color: #ffffff !important;
@@ -513,9 +514,19 @@
         }
 
         .contact-button .arrow {
-            font-size: 15px;
-            font-weight: 800;
-            line-height: 1;
+            width: 16px;
+            height: 16px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2.8;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            flex-shrink: 0;
+            transition: transform .2s;
+        }
+
+        .contact-button:hover .arrow {
+            transform: translateX(2px);
         }
 
         /* FOOTER */
@@ -720,6 +731,17 @@
 
             .intro-content .highlight {
                 font-size: 22px;
+            }
+
+            .contact-button {
+                padding: 14px 22px;
+                gap: 8px;
+            }
+
+            .contact-button .arrow {
+                width: 15px;
+                height: 15px;
+                stroke-width: 2.6;
             }
 
             .reference-list {
@@ -1115,10 +1137,16 @@
                     </p>
                     <div class="contact-actions">
                         <a href="mailto:info@mauriziobernardini.it" class="contact-button">
-                            Scrivimi via email   <span class="arrow">→</span>
+                            <span>Scrivimi via email</span>
+                            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 12h14M13 6l6 6-6 6" />
+                            </svg>
                         </a>
                         <a href="https://www.linkedin.com/in/mauber" target="_blank" rel="noopener noreferrer" class="contact-button">
-                            Contattami su LinkedIn   <span class="arrow">→</span>
+                            <span>Contattami su LinkedIn</span>
+                            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 12h14M13 6l6 6-6 6" />
+                            </svg>
                         </a>
                     </div>
                 </div>
